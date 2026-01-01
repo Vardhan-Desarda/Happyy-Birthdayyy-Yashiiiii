@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happyyyyyyy 16th Birthdayyyyyyyyy, YASHUUUUUUUUU! 🎈</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+    <style>
+        /* --- General Styles --- */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #a18cd1 100%);
+            color: #4a4a4a;
+            overflow-x: hidden;
+        }
+
+        /* --- Welcome Overlay --- */
+        #welcome-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ff8fa3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 1s ease, visibility 1s;
+        }
+        .envelope-container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .heart-icon { font-size: 50px; animation: heartbeat 1.2s infinite; }
+        @keyframes heartbeat { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
+        #open-btn {
+            background-color: #e91e63; color: white; border: none; padding: 15px 30px;
+            font-size: 1.2rem; border-radius: 50px; cursor: pointer; margin-top: 20px;
+        }
+        .hidden { opacity: 0; visibility: hidden; }
+
+        /* --- Sections --- */
+        .hero-section { text-align: center; padding: 60px 20px; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+        .hero-section h1 { font-size: 3rem; }
+        
+        .message-section { 
+            max-width: 800px; margin: 0 auto; background: rgba(255, 255, 255, 0.8); 
+            padding: 40px; border-radius: 20px; margin-bottom: 40px; line-height: 1.8;
+        }
+
+        /* --- Poem Card --- */
+        .poem-card {
+            background: rgba(255, 255, 255, 0.3); backdrop-filter: blur(12px);
+            border-radius: 20px; padding: 40px; text-align: center; margin: 40px auto;
+            max-width: 80%; border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .poem-text { font-size: 1.3rem; font-style: italic; white-space: pre-line; }
+
+        /* --- Scratch Card --- */
+        .scratch-card-wrapper { text-align: center; margin: 40px 0; }
+        .scratch-container {
+            position: relative; width: 300px; height: 150px; margin: 0 auto;
+            border: 4px solid #e91e63; border-radius: 10px; background: #fff; overflow: hidden;
+        }
+        .hidden-content {
+            position: absolute; width: 100%; height: 100%; display: flex;
+            flex-direction: column; justify-content: center; align-items: center; z-index: 1;
+        }
+        #scratch-card { position: absolute; top: 0; left: 0; z-index: 2; cursor: crosshair; touch-action: none; }
+
+        /* --- Photo Gallery --- */
+        .photo-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px; margin: 20px 0;
+        }
+        .photo-grid img { width: 100%; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-overlay">
+        <div class="envelope-container">
+            <div class="heart-icon">❤️</div>
+            <h2>Happiesttt Birthdayyyy Yashuuuuuu...</h2>
+            <button id="open-btn">Open the Birthday Card theres a surprise waiting for you</button>
+        </div>
+    </div>
+
+    <audio id="birthday-song" src="your-song.mp3" loop></audio>
+
+    <header class="hero-section">
+        <h1>Happyyyyyy Birthdayyyyyyy to My Amazing Yashasviii Biyaniiiiii!</h1>
+        <p>Another year, another distance... but my love is closer than ever.</p>
+        <p>(and i love youuuu veryyyyyyyy jyadaaaa muchhhh lmaooo (Lmao for meri crazy english tere pyaar mei)</p>
+    </header>
+
+    <section class="message-section">
+        <h2>A Message Across the Miles 💌</h2>
+        <p>My dearest Yashiiiiiiiiiiiii,</p>
+        <p>>Happiesttttttt Birthdayyyyyyyyyyy Yashuuuuuuuuu
+sweet 16 huh? 
+omg finally apn same age ke hueeeeeeeee
+and seee my babyyyy issss  growing up soo fasttt dekhte hi dekhteee 14 se 16 saal ki hogyiiiiiii wowwieeeeeeeeee.
+First of alll Thank you for everyyyyyyyythinggggggggg yashiiiiiiiii for every smile everyy love youuu everyy small thing you did for meeee every small thing you wrote for me and thank you for making me anpart of your life and chotu motu nahi a big part of your lifeee ill beeee gratefulllllll for this love this part and this lifeeee with yours ke liye foreverrrrr likee hameshaaaaaaaa. you dont know how special you make everything by judt putting your hand on it your that cute hand jiska ek handshake changed my whole dry tree life and made it cherry blossoms💗 i love youuuuuuu i really do mean every u every e and everyyyyyyyyyy thing i sayyyyyyyyy. you make me completeeee not in any one way but in EVERYYY WAYYYY....
+.</p>
+        <p>First of alll Thank you for everyyyyyyyythinggggggggg yashiiiiiiiii... you dont know how special you make everything by just putting your hand on it. Your that cute hand jiska ek handshake changed my whole dry tree life and made it cherry blossoms💗</p>
+        
+        <p><i>"Kabhiiiiii kabhiiiiiii mere dilll meiiiiiiii Khayalllll aaaaaaaataaaa haiiiii, ki kaise tujhkooo banayaaaaa gayaaa hai mereeee liyeee, ki kaise tujhkooo banayaaaaa gayaaa hai mereeee liyeee......."</i></p>
+
+        <p>what is my my life without you?
+nothing, i cant imagine. id probably wouldhave not yet been therein this world and i mean it youre like my hope of livingggg, tbh everything i dooooo are the things i do for my yashiiii and sacchi i mean all of thisss.</p>
+<p>what is Yashi for me?
+Everything, my partnerr, my love, my hope, my bestestttttt friendddd, my girlfriend, etc etccc cusss sab likhne jau toh khatam gai khel meraaaaa iskiye you are my everythinggg babyyyyyyy everythinggggggggg like literallyyyyyyyyyyyyyy. and ill do anything for youuuuu and i mean it tooo.........</p>
+<p>How are you soooo beautiful?
+how are you soooo intelligent??
+how are youuuu so so so sooo beautiful ki ek baar dekho toh dekhte hi reh jaoooo!?
+how do i look at you or text you and harr time naya naam yaad aata haiiiiii and naye naam se bulata huuuuu cus you are kuchuupuchuuuuu mera kuchupuchuuuuuuuu</p>
+<p>ife feels like dream jabse tu hui hai meri and aayi hai in my lifee (kya crazy bhasha hai meri bapre) like sachi yashiiiiiiiii, life has become a dream
+and mere dreams jo tere ho especially are the best like sacchi its like my bestest part of sleep i can live in my dream with you i can kiss you i cann take you out, hug you, sleep on your lap, listen to you, and just look at you adoring your beauty and thinking of myself as the luckiest man aliveeee, </p>
+<p>Yashasvi you are the sweetest person ive met, most caring person ive met, 
+pehle toh you were just a part of my big life but ab youve become my life isse jyada i cannot ask from god himself like isse jyada accha
+aur kyahi ho sakta hai except to marry you and keep you happy and satisfied and MAKE YOUR EVERY DREAM REAL chahe kitna bhi struggle ho i dont care i will do everything for my yashi and i mean every single nano second of thinking of thinking ive put in.
+</p>
+<p>Our calls, our choti moti nokjhok, Our misunderstandings, our kussspussss, Omg mere bolne pe tune kiye hue sa kaam, I LOVE IT ALLL, i love everyyy single zeptosecond of it.
+and now doo din mei will complete our 9 months and rn my babys turningg 16, sweet toh vaise hi hai tu but 16? oh my goddddddddddddddd likeee 4 more years mei ex teenager hawww yashii time runs nahi sprints bbi nahi IT TRAVELS THROUGH SPEED OF LIGHTTT likeee literally 3 x 10^8
+</p>
+<p>ts so crazyyy how one year ago i was just hoping ki mei tujhe kinchit hi sahi but tpasand toh aau but look at us noww in a relationship for 248 days and more 20000000 more to goo.  
+you are sooooooosoooo sooooo speciall like super specialllllllll 
+like sacchiiiiii
+ham tere pyaar mei sara aalam kho bethe haiiiiiiiiiiiii
+kyaaa khoob lagti hoooo badi sundar dikhti hoooooooooooooo
+</p>
+<p>jab bhi tu mujhe daat ti haiii ykkk i love ittttttttt like kitni masttt daat ti haiiiiiiiii jab bhi kei kuch natak karta hu you say "natak mat kar kyaa" i love it i love you i love every single thing about like everyyyyyy thinggggg everyyy fucking thinggggggggg
+see ive seen your two birthdays okay that means  kinda from the teenage ke start se tera okayyyy and ab we gotta se 20s 30s 40s 50s 60s 70s 80s 90s 100s saath mriiii sooo we have 9 more decades togetherrrrr and i promiseee every single year ill dooo something for youuuuuu something that i
+hope you like that makes us more closer andddd yk the best thing about writing is that tu na vo insaa ke baare mei itna sochti and acchi chize rahi toh you fall for them aur and tere baare mei chize buri hona is impossible cus tu hai hi itniiiii cute itni understanding itniiiii sundar itnii sweet itniiii wow like the best bestesttttttttttt
+</p>
+<p>Yk whenever apni baat nahi hoti hai cus tu bahar rahe ya fir mei rahu bhi par na karpau toh i legit feel so weird like sacchi kuch samajh hi nahi aata kya karna chahiye kya nahi, jab mei busy rehta hu tab toh thike mind diverted rehta but like see tu shaadi mei gayi i wasss missing you itnaaaaa jyada like extremely jyadaaaa mei bus ye hi sochra tha ki yashi kaisi hogiii vo thik hogi naaaaa, jyada exertion ki hogi toh bimar toh nahi ho gayi, i hope shes having funnnn, uske din kaise jaareeeeee , and etc etc likeee its crazyyy how small crush from chotu sa camp has taken over mera pura
+mind and hearttttt likeeee sooo cute she iss small crush se long life partnerrrr im toh looking forward to this to us getting everything we're dreaming snd then marrying cus like haaa yashiiiiii i cannot aisa imagine meri life without youuuuuuuuuu, only exception is tune na karna ho ya vagere vagere baki toh mei toh karuga ichhhhh directtttt baat khatammmmmm.
+</p>
+
+
+
+        <div class="poem-card">
+            <h1>Yashiiiiiiii its for you my love: 🎂</h1>
+            <div class="poem-text">
+                Sixteen years ago the world gained a light,
+                And today, Yashi you are shining so brighttt
+                Though miles and maps try to keep us apart,
+                You're the closest personn to my very heart.
+
+                I wish I could be there to see your smile,
+                to celebrate what people say "sweet sixteen" in beautiful stylee.
+                But until i can hold you, let this promise be true: 
+                My favourite partt of every day is simply loving you..💗
+            </div>
+            <p><strong>Always and Foreverrr ❤️</strong></p>
+        </div>
+<p>Happy 16th Birthdayyyyyyyyy Yashiiiiiiii, May your all wishes come trueeee anddd A day full of laughter, a ywar full of grace, im counting days until i see your faceeeeee❤️</p>
+
+        <div class="scratch-card-wrapper">
+            <h2>Your Prize, Scratch it! 🎁</h2>
+            <div class="scratch-container">
+                <div class="hidden-content">
+                    <h3>Your Prize:</h3>
+                    <p>Freeeee unlimited video calls forever!</p>
+                </div>
+                <canvas id="scratch-card" width="300" height="150"></canvas>
+            </div>
+            <p><i>Scratch the silver box!</i></p>
+        </div>
+
+        <h2>Some Picturesss (memoriess or to be memories)</h2>
+        <div class="photo-grid">
+            <img src="sathmei.jpg.jpeg" alt="us in some years?????">
+                     <p><b>This is going to be us in some years yashuuuuuuuuu i know this is going to happen and yes i love you soo much i just wish it was a real oneee but yes yashiiii one day will get so many photos together ki record hi tut jaye..... mwahs<b></p>
+        </div>
+
+        <h2>A Birthday Soundtrack 🎶</h2>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6lSBaWR2CExXtjbgY4yZ1O?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        
+        <p style="text-align: right; margin-top: 50px;">Your Dhannn-dhannn</p>
+ <p style="text-align: right; margin-top: 50px;">Signing off..</p>
+    </section>
+
+    <script>
+        // --- Overlay & Music Logic ---
+        document.getElementById('open-btn').addEventListener('click', function() {
+            document.getElementById('welcome-overlay').classList.add('hidden');
+            document.getElementById('birthday-song').play();
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+        });
+
+        // --- Scratch Card Logic ---
+        const canvas = document.getElementById('scratch-card');
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#C0C0C0';
+        ctx.fillRect(0, 0, 300, 150);
+
+        let isDrawing = false;
+        function scratch(e) {
+            if (!isDrawing) return;
+            const rect = canvas.getBoundingClientRect();
+            const x = (e.clientX || e.touches[0].clientX) - rect.left;
+            const y = (e.clientY || e.touches[0].clientY) - rect.top;
+            ctx.globalCompositeOperation = 'destination-out';
+            ctx.beginPath(); ctx.arc(x, y, 20, 0, Math.PI * 2); ctx.fill();
+        }
+        canvas.addEventListener('mousedown', () => isDrawing = true);
+        canvas.addEventListener('mouseup', () => isDrawing = false);
+        canvas.addEventListener('mousemove', scratch);
+        canvas.addEventListener('touchstart', (e) => { isDrawing = true; scratch(e); });
+        canvas.addEventListener('touchend', () => isDrawing = false);
+        canvas.addEventListener('touchmove', (e) => { e.preventDefault(); scratch(e); });
+    </script>
+</body>
+</html>
